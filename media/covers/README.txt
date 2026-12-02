@@ -25,5 +25,9 @@ drop a JPG with the matching filename (about 400x600 px):
   fools-errand.jpg
   malice.jpg
   ruin.jpg
+  white-fang.jpg
+  royal-assassin.jpg
+  treasure-island.jpg
+  prince-of-thorns.jpg
 
 No HTML changes are needed.
